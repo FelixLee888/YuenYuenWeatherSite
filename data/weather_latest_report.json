@@ -1,0 +1,1380 @@
+{
+  "generated_at_utc": "2027-01-01T16:22:03+00:00",
+  "mode": "full",
+  "run_date": "2027-01-01",
+  "forecast_date": "2027-01-02",
+  "eval_date": "2026-12-31",
+  "lookback_days": 14,
+  "sources": {
+    "configured": [
+      "open_meteo",
+      "met_no",
+      "met_office",
+      "openweather",
+      "google_weather"
+    ],
+    "available": [
+      "open_meteo",
+      "met_office",
+      "openweather",
+      "google_weather"
+    ],
+    "used_for_report": [
+      "open_meteo",
+      "met_office",
+      "openweather",
+      "google_weather"
+    ],
+    "missing_api_keys": [],
+    "skipped_errors": []
+  },
+  "zones": [
+    {
+      "name": "Ben Nevis",
+      "lat": 56.7969,
+      "lon": -5.0036,
+      "ensemble": {
+        "temp_min": -6.5,
+        "temp_max": -4.11,
+        "wind_max": 20.73,
+        "rainfall_chance": 80.4,
+        "wind_direction": "306",
+        "spread_temp": 4.9,
+        "spread_wind": 27.15
+      },
+      "briefing": "- Ben Nevis - -6.5 -> -4.1 C. moderate wind from NW (306°), peaking near 20.7 km/h (12.9 mph); higher model spread on temperature, higher model spread on wind. best window is late morning through afternoon after early cold. Temperatures stay near/below freezing on higher ground. Rain chance around 80%.",
+      "suitability": {
+        "cycling": "Poor",
+        "hiking": "Fair",
+        "skiing": "Good"
+      },
+      "source_forecasts": {
+        "google_weather": {
+          "source_label": "Google Weather",
+          "temp_min": -3.4,
+          "temp_max": -0.4,
+          "wind_max": 27,
+          "rainfall_chance": 55,
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -2.1,
+              "temp_max": -0.1,
+              "wind_max": 23,
+              "rainfall_chance": 35
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -3.4,
+              "temp_max": -0.4,
+              "wind_max": 27,
+              "rainfall_chance": 55
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -3.3,
+              "temp_max": -0.6,
+              "wind_max": 19,
+              "rainfall_chance": 10
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -3.1,
+              "temp_max": 2.7,
+              "wind_max": 42,
+              "rainfall_chance": 55
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": 1.4,
+              "temp_max": 2.5,
+              "wind_max": 58,
+              "rainfall_chance": 55
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": -0.6,
+              "temp_max": 1.9,
+              "wind_max": 48,
+              "rainfall_chance": 45
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": -1.8,
+              "temp_max": -0.3,
+              "wind_max": 26,
+              "rainfall_chance": 20
+            }
+          ]
+        },
+        "met_office": {
+          "source_label": "UK Met Office",
+          "temp_min": -5,
+          "temp_max": -5,
+          "wind_max": null,
+          "wind_direction": "347",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -5,
+              "temp_max": -5,
+              "wind_max": null,
+              "wind_direction": "348"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -5,
+              "temp_max": -5,
+              "wind_max": null,
+              "wind_direction": "347"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -5,
+              "temp_max": -5,
+              "wind_max": null,
+              "wind_direction": "347"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -5,
+              "temp_max": -4,
+              "wind_max": null,
+              "wind_direction": "347"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": -4,
+              "temp_max": -3,
+              "wind_max": null,
+              "wind_direction": "346"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": -4,
+              "temp_max": -2,
+              "wind_max": null,
+              "wind_direction": "347"
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": -5,
+              "temp_max": -4,
+              "wind_max": null,
+              "wind_direction": "347"
+            }
+          ]
+        },
+        "open_meteo": {
+          "source_label": "Open-Meteo",
+          "temp_min": -9.5,
+          "temp_max": -5.3,
+          "wind_max": 32.8,
+          "rainfall_chance": 84,
+          "wind_direction": "320",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -6.5,
+              "temp_max": -5.1,
+              "wind_max": 14,
+              "rainfall_chance": 33,
+              "wind_direction": "317"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -9.5,
+              "temp_max": -5.3,
+              "wind_max": 32.8,
+              "rainfall_chance": 84,
+              "wind_direction": "320"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -9.4,
+              "temp_max": -5.6,
+              "wind_max": 31.7,
+              "rainfall_chance": 80,
+              "wind_direction": "293"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -12.5,
+              "temp_max": -4.8,
+              "wind_max": 10.1,
+              "rainfall_chance": 71,
+              "wind_direction": "143"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": -4.8,
+              "temp_max": -1.5,
+              "wind_max": 22,
+              "rainfall_chance": 85,
+              "wind_direction": "211"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": -3.4,
+              "temp_max": -0.9,
+              "wind_max": 26.6,
+              "rainfall_chance": 86,
+              "wind_direction": "235"
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": -5.3,
+              "temp_max": -1.7,
+              "wind_max": 18,
+              "rainfall_chance": 78,
+              "wind_direction": "251"
+            }
+          ]
+        },
+        "openweather": {
+          "source_label": "OpenWeather",
+          "temp_min": -6.06,
+          "temp_max": -3.57,
+          "wind_max": 5.65,
+          "rainfall_chance": 87,
+          "wind_direction": "249",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -5.22,
+              "temp_max": -4.74,
+              "wind_max": 1.84,
+              "rainfall_chance": 0,
+              "wind_direction": "232"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -6.06,
+              "temp_max": -3.57,
+              "wind_max": 5.65,
+              "rainfall_chance": 87,
+              "wind_direction": "249"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -6.62,
+              "temp_max": -3.57,
+              "wind_max": 6.19,
+              "rainfall_chance": 20,
+              "wind_direction": "140"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -7.62,
+              "temp_max": -1.86,
+              "wind_max": 19.19,
+              "rainfall_chance": 100,
+              "wind_direction": "126"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": -1.87,
+              "temp_max": -0.32,
+              "wind_max": 17.53,
+              "rainfall_chance": 100,
+              "wind_direction": "208"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": -1.8,
+              "temp_max": -0.28,
+              "wind_max": 15.88,
+              "rainfall_chance": 100,
+              "wind_direction": "247"
+            }
+          ]
+        },
+        "met_no": {
+          "source_label": "MET Norway",
+          "temp_min": null,
+          "temp_max": null,
+          "wind_max": null
+        }
+      }
+    },
+    {
+      "name": "Cairngorms",
+      "lat": 57.1167,
+      "lon": -3.6667,
+      "ensemble": {
+        "temp_min": -3.93,
+        "temp_max": -1.78,
+        "wind_max": 29.26,
+        "rainfall_chance": 72.3,
+        "wind_direction": "314",
+        "spread_temp": 2.49,
+        "spread_wind": 26.28
+      },
+      "briefing": "- Cairngorms - -3.9 -> -1.8 C. moderate wind from NW (314°), peaking near 29.3 km/h (18.2 mph); higher model spread on wind. best window is late morning through afternoon after early cold. Temperatures stay near/below freezing on higher ground. Rain chance around 72%.",
+      "suitability": {
+        "cycling": "Poor",
+        "hiking": "Fair",
+        "skiing": "Good"
+      },
+      "source_forecasts": {
+        "google_weather": {
+          "source_label": "Google Weather",
+          "temp_min": -4.6,
+          "temp_max": -1.8,
+          "wind_max": 40,
+          "rainfall_chance": 35,
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -2.7,
+              "temp_max": -1.2,
+              "wind_max": 34,
+              "rainfall_chance": 40
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -4.6,
+              "temp_max": -1.8,
+              "wind_max": 40,
+              "rainfall_chance": 35
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -5.1,
+              "temp_max": -2.2,
+              "wind_max": 32,
+              "rainfall_chance": 65
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -4.4,
+              "temp_max": 1.5,
+              "wind_max": 63,
+              "rainfall_chance": 40
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": 1,
+              "temp_max": 1.6,
+              "wind_max": 61,
+              "rainfall_chance": 30
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": -1.3,
+              "temp_max": 1.3,
+              "wind_max": 55,
+              "rainfall_chance": 20
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": -2.7,
+              "temp_max": -1.1,
+              "wind_max": 35,
+              "rainfall_chance": 15
+            }
+          ]
+        },
+        "met_office": {
+          "source_label": "UK Met Office",
+          "temp_min": -3,
+          "temp_max": -2,
+          "wind_max": null,
+          "wind_direction": "353",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -2,
+              "temp_max": -2,
+              "wind_max": null,
+              "wind_direction": "354"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -3,
+              "temp_max": -2,
+              "wind_max": null,
+              "wind_direction": "353"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -2,
+              "temp_max": -1,
+              "wind_max": null,
+              "wind_direction": "353"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -3,
+              "temp_max": 0,
+              "wind_max": null,
+              "wind_direction": "353"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": 0,
+              "temp_max": 1,
+              "wind_max": null,
+              "wind_direction": "354"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": 0,
+              "temp_max": 2,
+              "wind_max": null,
+              "wind_direction": "355"
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": -1,
+              "temp_max": 0,
+              "wind_max": null,
+              "wind_direction": "354"
+            }
+          ]
+        },
+        "open_meteo": {
+          "source_label": "Open-Meteo",
+          "temp_min": -4.9,
+          "temp_max": -2.9,
+          "wind_max": 40,
+          "rainfall_chance": 73,
+          "wind_direction": "296",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -4,
+              "temp_max": -2.7,
+              "wind_max": 27.4,
+              "rainfall_chance": 62,
+              "wind_direction": "296"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -4.9,
+              "temp_max": -2.9,
+              "wind_max": 40,
+              "rainfall_chance": 73,
+              "wind_direction": "296"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -5.4,
+              "temp_max": -2,
+              "wind_max": 40,
+              "rainfall_chance": 75,
+              "wind_direction": "286"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -5.2,
+              "temp_max": -2.6,
+              "wind_max": 42.1,
+              "rainfall_chance": 65,
+              "wind_direction": "188"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": -2.6,
+              "temp_max": 0.6,
+              "wind_max": 44.6,
+              "rainfall_chance": 71,
+              "wind_direction": "201"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": -1.1,
+              "temp_max": 1.3,
+              "wind_max": 43.2,
+              "rainfall_chance": 62,
+              "wind_direction": "245"
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": -2.5,
+              "temp_max": 0.7,
+              "wind_max": 28.4,
+              "rainfall_chance": 39,
+              "wind_direction": "281"
+            }
+          ]
+        },
+        "openweather": {
+          "source_label": "OpenWeather",
+          "temp_min": -3.52,
+          "temp_max": -0.41,
+          "wind_max": 13.72,
+          "rainfall_chance": 87,
+          "wind_direction": "300",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -1.37,
+              "temp_max": -1.27,
+              "wind_max": 4.39,
+              "rainfall_chance": 20,
+              "wind_direction": "294"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -3.52,
+              "temp_max": -0.41,
+              "wind_max": 13.72,
+              "rainfall_chance": 87,
+              "wind_direction": "300"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -4.6,
+              "temp_max": 0.18,
+              "wind_max": 9.04,
+              "rainfall_chance": 43,
+              "wind_direction": "264"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -5.16,
+              "temp_max": 0.03,
+              "wind_max": 31.36,
+              "rainfall_chance": 100,
+              "wind_direction": "172"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": -0.29,
+              "temp_max": 2.13,
+              "wind_max": 25.42,
+              "rainfall_chance": 100,
+              "wind_direction": "204"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": 1.12,
+              "temp_max": 1.8,
+              "wind_max": 26.39,
+              "rainfall_chance": 100,
+              "wind_direction": "246"
+            }
+          ]
+        },
+        "met_no": {
+          "source_label": "MET Norway",
+          "temp_min": null,
+          "temp_max": null,
+          "wind_max": null
+        }
+      }
+    },
+    {
+      "name": "Glencoe",
+      "lat": 56.6833,
+      "lon": -5.1,
+      "ensemble": {
+        "temp_min": -0.19,
+        "temp_max": 2.7,
+        "wind_max": 14.08,
+        "rainfall_chance": 85.7,
+        "wind_direction": "298",
+        "spread_temp": 2.2,
+        "spread_wind": 20.97
+      },
+      "briefing": "- Glencoe - -0.2 -> 2.7 C. light wind from WNW (298°), peaking near 14.1 km/h (8.7 mph); higher model spread on wind. best window is mid-morning through mid-afternoon. Early frost/ice risk on exposed sections. Rain chance around 86%.",
+      "suitability": {
+        "cycling": "Good",
+        "hiking": "Good",
+        "skiing": "Fair"
+      },
+      "source_forecasts": {
+        "google_weather": {
+          "source_label": "Google Weather",
+          "temp_min": -2.1,
+          "temp_max": 1.2,
+          "wind_max": 29,
+          "rainfall_chance": 55,
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -0.9,
+              "temp_max": 1.5,
+              "wind_max": 24,
+              "rainfall_chance": 40
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -2.1,
+              "temp_max": 1.2,
+              "wind_max": 29,
+              "rainfall_chance": 55
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -3.3,
+              "temp_max": 0.4,
+              "wind_max": 19,
+              "rainfall_chance": 10
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -2.7,
+              "temp_max": 4.6,
+              "wind_max": 43,
+              "rainfall_chance": 65
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": 3.5,
+              "temp_max": 4.5,
+              "wind_max": 56,
+              "rainfall_chance": 55
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": 0.8,
+              "temp_max": 3.8,
+              "wind_max": 50,
+              "rainfall_chance": 55
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": -0.2,
+              "temp_max": 1.4,
+              "wind_max": 26,
+              "rainfall_chance": 20
+            }
+          ]
+        },
+        "met_office": {
+          "source_label": "UK Met Office",
+          "temp_min": 1,
+          "temp_max": 3,
+          "wind_max": null,
+          "wind_direction": "360",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": 1,
+              "temp_max": 3,
+              "wind_max": null,
+              "wind_direction": "1"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": 1,
+              "temp_max": 3,
+              "wind_max": null,
+              "wind_direction": "360"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": 0,
+              "temp_max": 3,
+              "wind_max": null,
+              "wind_direction": "359"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -1,
+              "temp_max": 5,
+              "wind_max": null,
+              "wind_direction": "360"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": 6,
+              "temp_max": 8,
+              "wind_max": null,
+              "wind_direction": "5"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": 6,
+              "temp_max": 8,
+              "wind_max": null,
+              "wind_direction": "4"
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": 4,
+              "temp_max": 6,
+              "wind_max": null,
+              "wind_direction": "2"
+            }
+          ]
+        },
+        "open_meteo": {
+          "source_label": "Open-Meteo",
+          "temp_min": -0.1,
+          "temp_max": 3.4,
+          "wind_max": 14,
+          "rainfall_chance": 84,
+          "wind_direction": "252",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": 1.2,
+              "temp_max": 3.4,
+              "wind_max": 4,
+              "rainfall_chance": 33,
+              "wind_direction": "140"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -0.1,
+              "temp_max": 3.4,
+              "wind_max": 14,
+              "rainfall_chance": 84,
+              "wind_direction": "252"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": 0.2,
+              "temp_max": 3.4,
+              "wind_max": 11.2,
+              "rainfall_chance": 80,
+              "wind_direction": "271"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -7.9,
+              "temp_max": 3,
+              "wind_max": 22,
+              "rainfall_chance": 71,
+              "wind_direction": "132"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": 3,
+              "temp_max": 6.2,
+              "wind_max": 25.2,
+              "rainfall_chance": 85,
+              "wind_direction": "215"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": 4.5,
+              "temp_max": 6.7,
+              "wind_max": 31.7,
+              "rainfall_chance": 86,
+              "wind_direction": "242"
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": 2.7,
+              "temp_max": 6.1,
+              "wind_max": 22.7,
+              "rainfall_chance": 78,
+              "wind_direction": "263"
+            }
+          ]
+        },
+        "openweather": {
+          "source_label": "OpenWeather",
+          "temp_min": -0.61,
+          "temp_max": 2.3,
+          "wind_max": 8.03,
+          "rainfall_chance": 100,
+          "wind_direction": "293",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": 1.31,
+              "temp_max": 2.15,
+              "wind_max": 1.66,
+              "rainfall_chance": 0,
+              "wind_direction": "48"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -0.61,
+              "temp_max": 2.3,
+              "wind_max": 8.03,
+              "rainfall_chance": 100,
+              "wind_direction": "293"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -1.65,
+              "temp_max": 2.24,
+              "wind_max": 5.08,
+              "rainfall_chance": 20,
+              "wind_direction": "73"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -2.49,
+              "temp_max": 3.91,
+              "wind_max": 21.1,
+              "rainfall_chance": 100,
+              "wind_direction": "115"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": 4.41,
+              "temp_max": 5.52,
+              "wind_max": 20.2,
+              "rainfall_chance": 100,
+              "wind_direction": "216"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": 4.41,
+              "temp_max": 5.71,
+              "wind_max": 19.3,
+              "rainfall_chance": 100,
+              "wind_direction": "260"
+            }
+          ]
+        },
+        "met_no": {
+          "source_label": "MET Norway",
+          "temp_min": null,
+          "temp_max": null,
+          "wind_max": null
+        }
+      }
+    },
+    {
+      "name": "Glenshee",
+      "lat": 56.8833,
+      "lon": -3.4167,
+      "ensemble": {
+        "temp_min": -4.83,
+        "temp_max": -2.1,
+        "wind_max": 29.06,
+        "rainfall_chance": 59.8,
+        "wind_direction": "331",
+        "spread_temp": 2,
+        "spread_wind": 7.43
+      },
+      "briefing": "- Glenshee - -4.8 -> -2.1 C. moderate wind from NNW (331°), peaking near 29.1 km/h (18.1 mph). best window is late morning through afternoon after early cold. Temperatures stay near/below freezing on higher ground. Rain chance around 60%.",
+      "suitability": {
+        "cycling": "Poor",
+        "hiking": "Fair",
+        "skiing": "Good"
+      },
+      "source_forecasts": {
+        "google_weather": {
+          "source_label": "Google Weather",
+          "temp_min": -4.2,
+          "temp_max": -1,
+          "wind_max": 34,
+          "rainfall_chance": 30,
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -2,
+              "temp_max": -0.3,
+              "wind_max": 29,
+              "rainfall_chance": 20
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -4.2,
+              "temp_max": -1,
+              "wind_max": 34,
+              "rainfall_chance": 30
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -4.6,
+              "temp_max": -1.6,
+              "wind_max": 27,
+              "rainfall_chance": 45
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -3.8,
+              "temp_max": 1.8,
+              "wind_max": 34,
+              "rainfall_chance": 45
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": 1.4,
+              "temp_max": 2,
+              "wind_max": 42,
+              "rainfall_chance": 30
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": -0.9,
+              "temp_max": 1.8,
+              "wind_max": 42,
+              "rainfall_chance": 20
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": -2.2,
+              "temp_max": -0.2,
+              "wind_max": 39,
+              "rainfall_chance": 15
+            }
+          ]
+        },
+        "met_office": {
+          "source_label": "UK Met Office",
+          "temp_min": -4,
+          "temp_max": -3,
+          "wind_max": null,
+          "wind_direction": "347",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -4,
+              "temp_max": -4,
+              "wind_max": null,
+              "wind_direction": "349"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -4,
+              "temp_max": -3,
+              "wind_max": null,
+              "wind_direction": "347"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -4,
+              "temp_max": -3,
+              "wind_max": null,
+              "wind_direction": "348"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -4,
+              "temp_max": -3,
+              "wind_max": null,
+              "wind_direction": "349"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": -3,
+              "temp_max": -1,
+              "wind_max": null,
+              "wind_direction": "350"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": -3,
+              "temp_max": 0,
+              "wind_max": null,
+              "wind_direction": "351"
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": -4,
+              "temp_max": -3,
+              "wind_max": null,
+              "wind_direction": "348"
+            }
+          ]
+        },
+        "open_meteo": {
+          "source_label": "Open-Meteo",
+          "temp_min": -6,
+          "temp_max": -2.3,
+          "wind_max": 29.5,
+          "rainfall_chance": 53,
+          "wind_direction": "324",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -4,
+              "temp_max": -1.5,
+              "wind_max": 21.6,
+              "rainfall_chance": 56,
+              "wind_direction": "316"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -6,
+              "temp_max": -2.3,
+              "wind_max": 29.5,
+              "rainfall_chance": 53,
+              "wind_direction": "324"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -4.9,
+              "temp_max": -0.9,
+              "wind_max": 24.5,
+              "rainfall_chance": 57,
+              "wind_direction": "320"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -4,
+              "temp_max": -1.3,
+              "wind_max": 26.6,
+              "rainfall_chance": 67,
+              "wind_direction": "236"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": -3,
+              "temp_max": 1.3,
+              "wind_max": 27.4,
+              "rainfall_chance": 73,
+              "wind_direction": "200"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": -0.4,
+              "temp_max": 2.3,
+              "wind_max": 36,
+              "rainfall_chance": 58,
+              "wind_direction": "246"
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": -1.6,
+              "temp_max": 1.6,
+              "wind_max": 26.3,
+              "rainfall_chance": 31,
+              "wind_direction": "287"
+            }
+          ]
+        },
+        "openweather": {
+          "source_label": "OpenWeather",
+          "temp_min": -4.65,
+          "temp_max": -1.52,
+          "wind_max": 26.57,
+          "rainfall_chance": 79,
+          "wind_direction": "323",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -1.96,
+              "temp_max": -1.39,
+              "wind_max": 9.83,
+              "rainfall_chance": 0,
+              "wind_direction": "334"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -4.65,
+              "temp_max": -1.52,
+              "wind_max": 26.57,
+              "rainfall_chance": 79,
+              "wind_direction": "323"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -6.7,
+              "temp_max": -2.36,
+              "wind_max": 21.71,
+              "rainfall_chance": 95,
+              "wind_direction": "319"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -7.56,
+              "temp_max": -3.01,
+              "wind_max": 25.81,
+              "rainfall_chance": 100,
+              "wind_direction": "106"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": -3.13,
+              "temp_max": -0.99,
+              "wind_max": 23.98,
+              "rainfall_chance": 100,
+              "wind_direction": "206"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": -1.79,
+              "temp_max": -0.68,
+              "wind_max": 29.88,
+              "rainfall_chance": 100,
+              "wind_direction": "262"
+            }
+          ]
+        },
+        "met_no": {
+          "source_label": "MET Norway",
+          "temp_min": null,
+          "temp_max": null,
+          "wind_max": null
+        }
+      }
+    },
+    {
+      "name": "Paisley",
+      "lat": 55.8473,
+      "lon": -4.4401,
+      "ensemble": {
+        "temp_min": -0.6,
+        "temp_max": 4.14,
+        "wind_max": 20.35,
+        "rainfall_chance": 76.5,
+        "wind_direction": "303",
+        "spread_temp": 1.09,
+        "spread_wind": 35.11
+      },
+      "briefing": "- Paisley - -0.6 -> 4.1 C. moderate wind from WNW (303°), peaking near 20.4 km/h (12.6 mph); higher model spread on wind. best window is mid-morning through mid-afternoon. Early frost/ice risk on exposed sections. Rain chance around 77%.",
+      "suitability": {
+        "cycling": "Good",
+        "hiking": "Good",
+        "skiing": "Fair"
+      },
+      "source_forecasts": {
+        "google_weather": {
+          "source_label": "Google Weather",
+          "temp_min": 0,
+          "temp_max": 3.7,
+          "wind_max": 48,
+          "rainfall_chance": 55,
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -0.6,
+              "temp_max": 3.5,
+              "wind_max": 16,
+              "rainfall_chance": 10
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": 0,
+              "temp_max": 3.7,
+              "wind_max": 48,
+              "rainfall_chance": 55
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -3.4,
+              "temp_max": 2.7,
+              "wind_max": 18,
+              "rainfall_chance": 10
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -2.6,
+              "temp_max": 7.3,
+              "wind_max": 42,
+              "rainfall_chance": 45
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": 6.5,
+              "temp_max": 7,
+              "wind_max": 50,
+              "rainfall_chance": 55
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": 3.1,
+              "temp_max": 6.7,
+              "wind_max": 47,
+              "rainfall_chance": 30
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": 2.2,
+              "temp_max": 4.6,
+              "wind_max": 32,
+              "rainfall_chance": 20
+            }
+          ]
+        },
+        "met_office": {
+          "source_label": "UK Met Office",
+          "temp_min": 0,
+          "temp_max": 4,
+          "wind_max": null,
+          "wind_direction": "359",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": 1,
+              "temp_max": 3,
+              "wind_max": null,
+              "wind_direction": "359"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": 0,
+              "temp_max": 4,
+              "wind_max": null,
+              "wind_direction": "359"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": 0,
+              "temp_max": 3,
+              "wind_max": null,
+              "wind_direction": "359"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -1,
+              "temp_max": 5,
+              "wind_max": null,
+              "wind_direction": "359"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": 5,
+              "temp_max": 8,
+              "wind_max": null,
+              "wind_direction": "4"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": 5,
+              "temp_max": 7,
+              "wind_max": null,
+              "wind_direction": "3"
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": 3,
+              "temp_max": 5,
+              "wind_max": null,
+              "wind_direction": "1"
+            }
+          ]
+        },
+        "open_meteo": {
+          "source_label": "Open-Meteo",
+          "temp_min": -1.7,
+          "temp_max": 3.8,
+          "wind_max": 16.6,
+          "rainfall_chance": 74,
+          "wind_direction": "273",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": -1.4,
+              "temp_max": 3.7,
+              "wind_max": 10.8,
+              "rainfall_chance": 22,
+              "wind_direction": "275"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -1.7,
+              "temp_max": 3.8,
+              "wind_max": 16.6,
+              "rainfall_chance": 74,
+              "wind_direction": "273"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": 1,
+              "temp_max": 4.2,
+              "wind_max": 23,
+              "rainfall_chance": 90,
+              "wind_direction": "269"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -4.2,
+              "temp_max": 4.9,
+              "wind_max": 20.9,
+              "rainfall_chance": 72,
+              "wind_direction": "127"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": 4.9,
+              "temp_max": 7,
+              "wind_max": 21.2,
+              "rainfall_chance": 78,
+              "wind_direction": "216"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": 5.1,
+              "temp_max": 7.3,
+              "wind_max": 32.8,
+              "rainfall_chance": 73,
+              "wind_direction": "246"
+            },
+            {
+              "date": "2027-01-07",
+              "temp_min": 2.5,
+              "temp_max": 6.8,
+              "wind_max": 27.7,
+              "rainfall_chance": 63,
+              "wind_direction": "266"
+            }
+          ]
+        },
+        "openweather": {
+          "source_label": "OpenWeather",
+          "temp_min": -0.27,
+          "temp_max": 4.79,
+          "wind_max": 12.89,
+          "rainfall_chance": 88,
+          "wind_direction": "287",
+          "next_7_days": [
+            {
+              "date": "2027-01-01",
+              "temp_min": 2.1,
+              "temp_max": 2.84,
+              "wind_max": 7.52,
+              "rainfall_chance": 0,
+              "wind_direction": "306"
+            },
+            {
+              "date": "2027-01-02",
+              "temp_min": -0.27,
+              "temp_max": 4.79,
+              "wind_max": 12.89,
+              "rainfall_chance": 88,
+              "wind_direction": "287"
+            },
+            {
+              "date": "2027-01-03",
+              "temp_min": -1.28,
+              "temp_max": 1.89,
+              "wind_max": 14.18,
+              "rainfall_chance": 92,
+              "wind_direction": "283"
+            },
+            {
+              "date": "2027-01-04",
+              "temp_min": -2.65,
+              "temp_max": 2.58,
+              "wind_max": 18.5,
+              "rainfall_chance": 100,
+              "wind_direction": "157"
+            },
+            {
+              "date": "2027-01-05",
+              "temp_min": 3.34,
+              "temp_max": 5.04,
+              "wind_max": 23.83,
+              "rainfall_chance": 100,
+              "wind_direction": "225"
+            },
+            {
+              "date": "2027-01-06",
+              "temp_min": 4.3,
+              "temp_max": 5.09,
+              "wind_max": 31.68,
+              "rainfall_chance": 100,
+              "wind_direction": "259"
+            }
+          ]
+        },
+        "met_no": {
+          "source_label": "MET Norway",
+          "temp_min": null,
+          "temp_max": null,
+          "wind_max": null
+        }
+      }
+    }
+  ],
+  "mwis_pdf_links": [
+    "https://www.mwis.org.uk/forecasts/open-pdf/NW?pdf=nw-mwi-wm14713_2027-01-01_154427_2816.pdf",
+    "https://www.mwis.org.uk/forecasts/open-pdf/WH?pdf=wh-mwi-wm14713_2027-01-01_154442_1324.pdf",
+    "https://www.mwis.org.uk/forecasts/open-pdf/EH?pdf=eh-mwi-wm14713_2027-01-01_154421_6527.pdf",
+    "https://www.mwis.org.uk/forecasts/open-pdf/SH?pdf=sh-mwi-wm14713_2027-01-01_154436_8972.pdf",
+    "https://www.mwis.org.uk/forecasts/open-pdf/SU?pdf=su-mwi-wm14713_2027-01-01_154439_9896.pdf"
+  ]
+}
